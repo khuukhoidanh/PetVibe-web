@@ -7,8 +7,8 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="./icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&display=swap">
-  <script type="module" crossorigin src="./assets/index-BYizKdOS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ReJFojff.css">
+  <script type="module" crossorigin src="./assets/index-Cd8gYLQm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DhL00SAf.css">
 </head>
 <body>
 <header>
@@ -17,13 +17,17 @@
   <button id="line" type="button">Xếp lại hàng</button>
   <button id="play" type="button">Dừng hết</button>
 </header>
-<main id="stage" aria-label="Sân có 11 con thú"><p id="tip">Bấm một con để chỉnh. Giữ và kéo để nhấc nó đi. Lắc lên xuống thật nhanh thì nó xoay vòng.</p></main>
+<main id="stage" aria-label="Sân thú"><p id="tip">Bấm một con để chỉnh. Giữ và kéo để nhấc nó đi. Lắc lên xuống thật nhanh thì nó xoay vòng.</p></main>
 <aside aria-label="Bảng chỉnh">
   <section>
     <div class="who"><canvas id="face" width="64" height="64" aria-hidden="true"></canvas><div><h2 id="name"></h2><p id="now" aria-live="polite"></p></div></div>
     <div class="row" style="margin-top:12px"><button id="one" type="button">Từng con</button><button id="all" type="button">Cả 11 con</button></div>
   </section>
-  <section><h3>Hoạt ảnh</h3><div id="acts"></div></section>
+  <section>
+    <div class="head"><h3>Thú trên sân <span id="count"></span></h3><button id="everyone" type="button">Gọi hết ra</button></div>
+    <div id="roster" role="group" aria-label="Bấm để cất đi hoặc gọi ra"></div>
+  </section>
+  <section class="wide"><h3>Hoạt ảnh</h3><div id="acts"></div></section>
   <section>
     <h3>Sinh hoạt</h3>
     <div class="row"><button id="roam" type="button">Đi dạo</button><button id="playtime" type="button">Rủ chơi</button><button id="row" type="button">Cãi nhau</button></div>
