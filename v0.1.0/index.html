@@ -2,21 +2,24 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#bfe6f7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>Mì Ơi!</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="./assets/icon-192-DGX2GOgA.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap">
-  <script type="module" crossorigin src="./assets/index-CjrFObxc.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Ksl5wYrr.css">
+  <script type="module" crossorigin src="./assets/index-D3vTvCLb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D0-iUhK1.css">
 </head>
 <body>
 <h1>Mì Ơi!</h1>
-<main id="view"><div id="stage" aria-label="Các bạn thú"><canvas id="picture" aria-hidden="true"></canvas><p id="tip">Kéo một bạn lên, vung tay rồi thả để quăng.</p></div></main>
-<footer>
-<fieldset id="scenes"><legend>Cảnh</legend></fieldset>
-<fieldset id="times"><legend>Thời gian trong ngày</legend><button type="button" id="sang">Sáng</button><button type="button" id="chieu">Chiều</button><button type="button" id="toi">Tối</button></fieldset>
-<small>v0.1.0 bản thử</small>
-</footer>
+<main id="view"><div id="stage" aria-label="Các bạn thú"><canvas id="picture" aria-hidden="true"></canvas></div></main>
+<nav id="scenes" class="signs" aria-label="Đổi cảnh"></nav>
+<div id="tools" class="signs"><button type="button" id="hour" class="sign"></button><button type="button" id="full" class="sign" hidden></button></div>
+<button type="button" id="left" class="arrow" aria-label="Xem bên trái" hidden></button><button type="button" id="right" class="arrow" aria-label="Xem bên phải" hidden></button>
+<p id="tip">Kéo một bạn lên, vung tay rồi thả để quăng.</p>
+<small>v0.1.0</small>
 </body>
 </html>
