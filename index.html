@@ -7,12 +7,12 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="./icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&display=swap">
-  <script type="module" crossorigin src="./assets/index-BmXGR5rz.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D08sY7su.css">
+  <script type="module" crossorigin src="./assets/index-ChRosSqg.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DZS_kxDr.css">
 </head>
 <body>
 <header>
-  <h1>Mì Ơi! Quản trị <small>Trang nội bộ</small></h1>
+  <div class="title"><h1>Mì Ơi! Quản trị</h1><p>Trang nội bộ <button id="version" type="button" aria-haspopup="dialog"></button></p></div>
   <button id="undo" type="button" disabled>Hoàn tác</button>
   <button id="line" type="button">Xếp lại hàng</button>
   <button id="play" type="button">Dừng hết</button>
@@ -32,5 +32,9 @@
     </div>
   </section>
 </aside>
+<dialog id="updates" aria-labelledby="updatesTitle">
+  <header><h2 id="updatesTitle">Các bản cập nhật</h2><button id="close" type="button">Đóng</button></header>
+  <ol id="log" tabindex="0" aria-label="Danh sách bản cập nhật"></ol>
+</dialog>
 </body>
 </html>
