@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản trị thú cưng Mì Ơi!</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="./icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&display=swap">
+  <script type="module" crossorigin src="./assets/index-DQcFyCIl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-AiMgn290.css">
+</head>
+<body>
+<header>
+  <h1>Mì Ơi! Quản trị <small>Trang nội bộ</small></h1>
+  <button id="undo" type="button" disabled>Hoàn tác</button>
+  <button id="line" type="button">Xếp lại hàng</button>
+  <button id="play" type="button">Dừng hết</button>
+</header>
+<main id="stage" aria-label="Sân có 10 con thú"><p id="tip">Bấm một con để chỉnh. Giữ và kéo để nhấc nó đi.</p></main>
+<aside aria-label="Bảng chỉnh">
+  <section>
+    <div class="who"><canvas id="face" width="64" height="64" aria-hidden="true"></canvas><div><h2 id="name"></h2><p id="now" aria-live="polite"></p></div></div>
+    <div class="row" style="margin-top:12px"><button id="one" type="button">Từng con</button><button id="all" type="button">Cả 10 con</button></div>
+  </section>
+  <section><h3>Hoạt ảnh</h3><div id="acts"></div></section>
+  <section>
+    <h3>Tuổi</h3><div class="row" id="ages"></div>
+    <div style="margin-top:10px">
+      <label>Cỡ<input id="size" type="range" min="50" max="200" step="25"><output id="sizeV"></output></label>
+      <label>Tốc độ<input id="speed" type="range" min="25" max="300" step="25"><output id="speedV"></output></label>
+    </div>
+  </section>
+</aside>
+</body>
+</html>
