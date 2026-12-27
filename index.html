@@ -7,8 +7,8 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="./icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&display=swap">
-  <script type="module" crossorigin src="./assets/index-LDA7zy1o.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BXIoENox.css">
+  <script type="module" crossorigin src="./assets/index-D9jjQAer.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DWhV0szy.css">
 </head>
 <body>
 <header>
@@ -16,8 +16,10 @@
   <button id="undo" type="button" disabled>Hoàn tác</button>
   <button id="line" type="button">Xếp lại hàng</button>
   <button id="play" type="button">Dừng hết</button>
+  <button id="sound" type="button"></button>
+  <button id="book" type="button"></button>
 </header>
-<main id="stage" aria-label="Sân thú"><p id="tip">Bấm để chỉnh, kéo để nhấc, lắc để xoay, vung rồi thả để quăng. Nút đi dạo, chơi, cãi nhau, quýnh lộn, cất bớt nằm ở bảng chỉnh.</p></main>
+<main id="stage" aria-label="Sân thú"><p id="tip">Bấm: mở nút. Giữ: vuốt ve. Kéo: nhấc, vung là quăng.</p></main>
 <aside aria-label="Bảng chỉnh">
   <section>
     <div class="who"><canvas id="face" width="64" height="64" aria-hidden="true"></canvas><div><h2 id="name"></h2><p id="now" aria-live="polite"></p></div></div>
@@ -27,11 +29,17 @@
     <div class="head"><h3>Thú trên sân <span id="count"></span></h3><button id="everyone" type="button">Gọi hết ra</button></div>
     <div id="roster" role="group" aria-label="Bấm để cất đi hoặc gọi ra"></div>
   </section>
+  <section id="kitchen">
+    <div class="head"><h3>Cho ăn</h3><button id="ask" type="button">Hỏi cả đàn thèm gì</button></div>
+    <p class="how">Giữ một món rồi kéo tới con nào cũng được.</p>
+    <div id="taste"></div>
+    <div id="foods"></div>
+  </section>
   <section>
     <h3>Sinh hoạt</h3>
-    <div class="row two"><button id="roam" type="button">Đi dạo</button><button id="playtime" type="button">Rủ chơi</button><button id="row" type="button">Cãi nhau</button><button id="fight" type="button">Quýnh lộn</button></div>
+    <div class="row two"><button id="roam" type="button">Đi dạo</button><button id="playtime" type="button">Rủ chơi</button><button id="row" type="button">Cãi nhau</button><button id="fight" type="button">Quýnh lộn</button><button id="soil" type="button">Làm dính bùn</button></div>
   </section>
-  <section class="wide"><h3>Hoạt ảnh thường ngày</h3><div id="daily" class="acts"></div><h3>Hoạt ảnh cãi nhau, quýnh lộn</h3><div id="feud" class="acts"></div></section>
+  <section class="wide"><h3>Hoạt ảnh thường ngày</h3><div id="daily" class="acts"></div><h3>Hoạt ảnh ăn uống</h3><div id="meal" class="acts"></div><h3>Hoạt ảnh cãi nhau, quýnh lộn</h3><div id="feud" class="acts"></div></section>
   <section>
     <h3>Tuổi</h3><div class="row" id="ages"></div>
     <div style="margin-top:10px">
