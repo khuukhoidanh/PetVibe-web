@@ -19,8 +19,8 @@
 <link rel="icon" href="./assets/play-192-DE020lf3.png">
 <meta name="apple-mobile-web-app-title" content="Mì Ơi!">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap">
-  <script type="module" crossorigin src="./assets/index-CeRRouy-.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CyoQ8kQ6.css">
+  <script type="module" crossorigin src="./assets/index-B4mcIlIq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CXMEGEUI.css">
 </head>
 <body>
 <h1>Mì Ơi!</h1>
@@ -31,16 +31,19 @@
 <button type="button" id="left" class="arrow" aria-label="Xem bên trái" hidden></button><button type="button" id="right" class="arrow" aria-label="Xem bên phải" hidden></button>
 <section id="bag" aria-label="Ba lô" hidden>
   <p id="hint" aria-live="polite"></p>
-  <button type="button" id="shut" aria-label="Đóng ba lô">Đóng</button>
-  <div class="part"><header><h2 id="foodTitle"></h2><b id="xu" role="img"></b></header><p id="none" hidden>Hết đồ ăn rồi! Chút nữa có thêm. Ra Nông trại hái hoặc chơi Hứng đồ ăn thì có liền.</p><div id="plates"></div></div>
-  <div class="part"><header><h2 id="bagTitle"></h2><button type="button" id="allOut">Lấy hết ra</button><button type="button" id="allIn">Cất hết</button></header><div id="slots"></div></div>
+  <div class="top"><div class="tabs" role="tablist" aria-label="Trong ba lô"><button type="button" role="tab" id="bagTitle" aria-controls="petPart"></button><button type="button" role="tab" id="foodTitle" aria-controls="foodPart"></button></div><button type="button" id="shut" aria-label="Đóng ba lô">Đóng</button></div>
+  <div class="part" id="petPart" role="tabpanel" aria-labelledby="bagTitle"><header><b id="xu" role="img"></b><button type="button" id="allOut">Lấy hết ra</button><button type="button" id="allIn">Cất hết</button></header><div id="slots"></div></div>
+  <div class="part" id="foodPart" role="tabpanel" aria-labelledby="foodTitle" hidden><p id="none" hidden>Hết đồ ăn rồi! Chút nữa có thêm. Ra Nông trại hái hoặc chơi Hứng đồ ăn thì có liền.</p><div id="plates"></div></div>
 </section>
 <button type="button" id="sound" class="round"></button><button type="button" id="book" class="round"></button>
-<button type="button" id="fish" class="round" aria-label="Câu cá" title="Câu cá" aria-haspopup="dialog"></button>
 <button type="button" id="settings-button" class="round" aria-label="Cài đặt" title="Cài đặt" aria-haspopup="dialog" aria-controls="settings"></button>
 <dialog id="settings" aria-labelledby="settings-title">
   <form method="dialog">
     <header><h2 id="settings-title">Cài đặt</h2><button type="submit" aria-label="Đóng cài đặt">×</button></header>
+    <div class="setting volume">
+      <label for="volume"><b>Âm lượng</b></label><output id="volume-now" for="volume"></output>
+      <input type="range" id="volume" min="0" max="100" step="5">
+    </div>
     <label class="setting">
       <span><b id="swear-title">Cho phép chửi thề</b><span id="swear-note">Khi bật, các bé có thể chửi thề. Từ tục vẫn được che bằng dấu *.</span></span>
       <input type="checkbox" role="switch" id="allow-swear" aria-labelledby="swear-title" aria-describedby="swear-note">
