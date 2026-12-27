@@ -10,6 +10,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <script>
+// The language someone chose, see src/i18n.js. It has to be known before the rest of the page starts.
+try{document.documentElement.lang={tw:'zh-Hant-TW',en:'en'}[localStorage.getItem('mioi-tieng')]||'vi'}catch{}
 // Before the first paint: Safari takes the colour of its bars from it, and does not ask again.
 {const h=new Date().getHours(),t=h>=5&&h<16?'sang':h>=16&&h<19?'chieu':'toi';document.documentElement.dataset.time=t;document.querySelector('meta[name=theme-color]').content={sang:'#bfe6f7',chieu:'#f7b99c',toi:'#1b2050'}[t]}
 </script>
@@ -19,8 +21,8 @@
 <link rel="icon" href="./assets/play-192-DE020lf3.png">
 <meta name="apple-mobile-web-app-title" content="Mì Ơi!">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap">
-  <script type="module" crossorigin src="./assets/index-32Ati2Px.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D1wV-ZYC.css">
+  <script type="module" crossorigin src="./assets/index-Dthrm0l_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-dw1zMEYx.css">
 </head>
 <body>
 <h1>Mì Ơi!</h1>
@@ -37,6 +39,7 @@
 </section>
 <button type="button" id="sound" class="round"></button><button type="button" id="book" class="round"></button>
 <button type="button" id="settings-button" class="round" aria-label="Cài đặt" title="Cài đặt" aria-haspopup="dialog" aria-controls="settings"></button>
+<button type="button" id="language-button" class="round" aria-haspopup="dialog" aria-controls="language"></button>
 <dialog id="settings" aria-labelledby="settings-title">
   <form method="dialog">
     <header><h2 id="settings-title">Cài đặt</h2><button type="submit" aria-label="Đóng cài đặt">×</button></header>
@@ -51,6 +54,7 @@
     <button type="submit" class="close-settings">Xong</button>
   </form>
 </dialog>
+<dialog id="language" aria-labelledby="language-title"></dialog>
 <small id="version"></small>
 </body>
 </html>
